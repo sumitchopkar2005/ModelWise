@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --paper: #f6f3ec;
+  --paper-deep: #eee9df;
+  --ink: #171815;
+  --ink-soft: #4e5049;
+  --ink-faint: #7c7d73;
+  --forest: #1d4d3f;
+  --forest-bright: #2b6b57;
+  --amber: #b86b1e;
+  --line: #d8d2c4;
+  --line-soft: #e6e0d3;
+  --surface: #fffdf8;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: #1d4d3f; color: #fffdf8; }
+
+.font-display {
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.font-data {
+  font-family: "SFMono-Regular", "Cascadia Code", "Roboto Mono", Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.eyebrow {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--forest);
+}
+
+.eyebrow-muted {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.paper-grid {
+  background-image:
+    linear-gradient(to right, rgba(23, 24, 21, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(23, 24, 21, 0.055) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.hairline { border-color: var(--line); }
+.hairline-soft { border-color: var(--line-soft); }
+
+.link-underline {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  background-size: 0% 1px;
+  transition: background-size 180ms ease;
+}
+.link-underline:hover { background-size: 100% 1px; }
+
+.data-table th {
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--ink-faint);
+  font-weight: 600;
+}
+
+input, select, textarea { font: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--forest);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  nav, footer, .no-print { display: none !important; }
+  body { background: #ffffff; color: #000000; }
+  .print-break { page-break-before: always; }
+}
