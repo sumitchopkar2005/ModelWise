@@ -27,14 +27,6 @@ See `.env.example`. Supabase, Gemini, Upstash, and Resend are optional. The manu
 
 Deploy to Vercel. Add environment variables in the Vercel project settings. Run Supabase migrations from `supabase/migrations`.
 
-## Live URL
-
-To be added after deployment.
-
-## Demo video
-
-To be added after recording.
-
 ## Trade-offs
 
 1. Server-side calculations instead of client-side: keeps pricing and rules consistent, but adds API latency.
